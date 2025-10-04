@@ -1,0 +1,171 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  transition: background 0.3s ease;
+}
+
+body.dark {
+  background: #121212;
+  color: #eee;
+}
+
+.container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 420px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.dark .container {
+  background: #1e1e1e;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+#taskInput {
+  flex: 1 1 55%;
+  min-width: 180px;
+}
+
+#deadlineInput {
+  flex: 1 1 25%;
+  min-width: 120px;
+}
+#searchInput {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#addTaskBtn {
+  flex: 1 1 15%;
+  min-width: 90px;
+  background: #007bff;
+  color: white;
+}
+
+#addTaskBtn:hover {
+  background: #0056b3;
+}
+
+#toggleTheme {
+  flex: 0 0 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #444;
+  color: #fff;
+}
+
+.filter-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 8px;
+}
+
+.filter-buttons button {
+  background: #ddd;
+}
+
+.filter-buttons button:hover {
+  background: #bbb;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+li span {
+  flex: 1;
+  cursor: pointer;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: green;
+}
+
+li .deadline {
+  font-size: 0.8em;
+  color: gray;
+  margin-left: 8px;
+}
+
+button.complete-btn {
+  background: #28a745;
+  color: #fff;
+}
+
+button.delete-btn {
+  background: #dc3545;
+  color: #fff;
+}
+
+button.edit-btn {
+  background: #ffc107;
+  color: #000;
+}
+
+li.fade {
+  animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body.dark li {
+  background: #2a2a2a;
+  border-color: #444;
+}

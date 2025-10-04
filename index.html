@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ultimate To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📝 Ultimate To-Do List</h1>
+
+      <div class="top-bar">
+        <input type="text" id="taskInput" placeholder="Enter a new task..." />
+        <input type="date" id="deadlineInput" />
+        <button id="addTaskBtn">Add Task</button>
+        <button id="toggleTheme">🌙</button>
+      </div>
+
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="Search task..." />
+        <div class="filter-buttons">
+          <button data-filter="all">All</button>
+          <button data-filter="completed">Completed</button>
+          <button data-filter="pending">Pending</button>
+        </div>
+      </div>
+
+      <p id="taskCount">0 tasks</p>
+
+      <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
